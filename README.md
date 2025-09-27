@@ -1,6 +1,19 @@
-# StarCoinUZB_bot
+# StarCoinUZB Telegram Bot
 
-Telegram Stars savdosi va konkurs ekotizimi (Railway deploy + Supabase DB).
+Telegram Stars sotib olish va sotish uchun bot.
+
+## Features
+
+- ⭐ Telegram Stars sotib olish
+- 💰 Telegram Stars sotish  
+- 💳 PayMe va Click to'lov tizimlari
+- 👥 Referral tizimi
+- 🎟 Konkurslar
+- 📊 Admin panel
+
+## Deploy to Railway
+
+[![Deploy on Railway](https://railway.app/button.svg)](https://railway.app/new)
 
 ## Tez start
 1) `.env` faylini yarating:
