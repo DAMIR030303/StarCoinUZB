@@ -1,10 +1,11 @@
 from aiogram import Router, types, F
+from aiogram.filters import Command
 from ..utils.keyboards import main_menu_kb
 from ..config import settings
 
 router = Router()
 
-@router.message(commands=["start"])
+@router.message(Command("start"))
 async def start_handler(msg: types.Message):
     """Bot ishga tushganda birinchi xabar"""
     await msg.answer(
