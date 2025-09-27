@@ -1,0 +1,18 @@
+You are an elite coder. Implement the StarCoinUZB_bot according to the TZ:
+
+Stack: Python 3.11, Aiogram 3 (webhook mode), FastAPI, Supabase Postgres (RLS), Railway deploy.
+Folders already created. Fill modules with production-grade code.
+
+Tasks:
+1) Complete payments webhooks (Payme/Click) with signature/HMAC verification, idempotency key, retries, and status transitions.
+2) Implement Stars provider API client (buy/sell/price). Cache price for 30s. Add circuit-breaker when price delta > X% in 10 min.
+3) Implement buy/sell handlers: input validation, min/max limits, rounding (UZS=2, STARS=4, RATE=6). Write double-entry ledger.
+4) Contests: CRUD, tickets, VIP/gift sources, draw with SHA-256 proof-hash (seed=server_salt+ends_at+contest_id), winners insert, cashback for non-winners.
+5) Referrals: unique link start payload, valid referral rules, weekly leaderboard, anti self-ref.
+6) Antifraud: per-user daily limits, IP/device indicators hook (placeholder), flag suspicious users.
+7) Admin: stats, settings (spread, min/max, cashback), orders/payments list + CSV export. RBAC via ADMIN_IDS.
+8) Supabase: write queries for tables in TZ (users, payments, orders, ledger, contests, tickets, winners, referrals, prices, settings, audit_logs). Add TODO for RLS policies.
+9) Add error handling and logging (loguru). Add Sentry if SENTRY_DSN set.
+10) Add tests (pytest) for price calc, rounding, idempotency, and draw reproducibility given seed.
+
+Deliver clean, typed code with docstrings.

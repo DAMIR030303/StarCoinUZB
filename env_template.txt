@@ -1,0 +1,29 @@
+# Telegram Bot Configuration
+BOT_TOKEN=your_telegram_bot_token_here
+WEBHOOK_URL=https://your-domain.com/telegram/webhook
+
+# Supabase Configuration
+SUPABASE_URL=your_supabase_project_url
+SUPABASE_ANON_KEY=your_supabase_anon_key
+SUPABASE_SERVICE_ROLE_KEY=your_supabase_service_role_key
+
+# Payment Gateways Configuration
+PAYME_MERCHANT_ID=your_payme_merchant_id
+PAYME_SECRET_KEY=your_payme_secret_key
+CLICK_MERCHANT_ID=your_click_merchant_id
+CLICK_SECRET_KEY=your_click_secret_key
+
+# Provider API Configuration
+PROVIDER_API_URL=your_provider_api_url
+PROVIDER_API_KEY=your_provider_api_key
+
+# Trading Configuration
+SPREAD_DEFAULT_PCT=0.12
+ORDER_MIN_STARS=5
+ORDER_MAX_STARS=10000
+
+# Admin Configuration
+ADMIN_IDS=123456789,987654321
+
+# Monitoring
+SENTRY_DSN=your_sentry_dsn_url
